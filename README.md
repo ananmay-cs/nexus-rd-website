@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" src="docs/banner-dark.svg">
-    <img src="docs/banner-light.svg" alt="Nexus R&D banner" width="100%">
-  </picture>
+  <img src="https://raw.githubusercontent.com/ananmay-cs/nexus-rd-website/main/docs/banner-dark.svg" alt="Nexus R&D banner" width="100%">
 </p>
 
 <p align="center">
