@@ -1,10 +1,8 @@
 <p align="center">
-  <a href="https://github.com/ananmay-cs/nexus-rd-website">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" src="https://cdn.jsdelivr.net/gh/ananmay-cs/nexus-rd-website@main/docs/banner-dark.svg">
-      <img src="https://cdn.jsdelivr.net/gh/ananmay-cs/nexus-rd-website@main/docs/banner-light.svg" alt="Nexus R&D banner" width="100%">
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" src="docs/banner-dark.svg">
+    <img src="docs/banner-light.svg" alt="Nexus R&D banner" width="100%">
+  </picture>
 </p>
 
 <p align="center">
