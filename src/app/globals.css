@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-dark: #090D16;
+}

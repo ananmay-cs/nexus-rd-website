@@ -1,0 +1,76 @@
+{
+  "mission": {
+    "badge": "Advanced R&D Laboratory",
+    "title": "Architecting Autonomous Intelligence",
+    "headline": "The Future of Software is Autonomous & Collaborative",
+    "description": "Nexus R&D builds enterprise-grade autonomous systems, verifiable multi-agent workflows, and decentralized software engineering organizations that operate with absolute human governance."
+  },
+  "metrics": [
+    { "value": "99.8%", "label": "Verification Accuracy", "desc": "Formal checks on generated code" },
+    { "value": "10x", "label": "Execution Velocity", "desc": "Parallelized DAG task runners" },
+    { "value": "0-Trust", "label": "Security Model", "desc": "Least-privilege tool isolation" },
+    { "value": "24/7", "label": "Autonomous R&D", "desc": "Continuous background pipelines" }
+  ],
+  "researchAreas": [
+    {
+      "id": "agentic",
+      "number": "01",
+      "title": "Agentic Workflows & Multi-Agent Collaboration",
+      "description": "Decentralized protocols allowing specialized AI agents to negotiate task decomposition, publish API contracts, and execute complex engineering pipelines in real-time.",
+      "tags": ["Protocols", "P2P Agents", "Contract Locking"]
+    },
+    {
+      "id": "alignment",
+      "number": "02",
+      "title": "Human-AI Alignment & Governance",
+      "description": "Centralized approval gates, immutable SQLite audit trails, and strict role-based scopes ensuring absolute human oversight over critical system actions.",
+      "tags": ["Audit Logs", "Approval Gates", "Safety Guardrails"]
+    },
+    {
+      "id": "dag",
+      "number": "03",
+      "title": "Long-Horizon DAG Schedulers",
+      "description": "Advanced Directed Acyclic Graph engines that group independent tasks into simultaneous execution batches while automatically unlocking downstream deliverables.",
+      "tags": ["DAG Engine", "Parallel Batching", "Dynamic Rescheduling"]
+    },
+    {
+      "id": "sandboxing",
+      "number": "04",
+      "title": "Git Worktree Sandboxing",
+      "description": "Isolated per-agent git worktrees and automated pre-integration test runners preventing workspace conflicts before protected merges into main.",
+      "tags": ["Git Worktrees", "Conflict Resolution", "Protected Main"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Daedalus",
+      "codename": "DAEDALUS-01",
+      "category": "Autonomous Company Simulator",
+      "description": "An end-to-end Electron desktop app simulating an entire software team with round-table interfaces and live agent collaboration.",
+      "status": "Production Active",
+      "lead": "Dr. Elena Vance"
+    },
+    {
+      "name": "Project Synapse",
+      "codename": "SYNAPSE-V2",
+      "category": "Cross-Agent Comms Protocol",
+      "description": "High-throughput asynchronous messaging layer for inter-agent technical negotiations and blocker notifications.",
+      "status": "Beta Testing",
+      "lead": "Marcus Thorne"
+    },
+    {
+      "name": "Project Sentinel",
+      "codename": "SENTINEL-SEC",
+      "category": "Formal Code Reviewer",
+      "description": "Automated peer review engine that audits AST diffs, checks security vulnerabilities, and verifies test coverage.",
+      "status": "Active R&D",
+      "lead": "Dr. Sarah Lin"
+    }
+  ],
+  "team": [
+    { "name": "Dr. Elena Vance", "role": "Principal AI Architect", "focus": "Orchestration & DAG Engines" },
+    { "name": "Marcus Thorne", "role": "Systems Engineering Lead", "focus": "Distributed IPC & SQLite" },
+    { "name": "Dr. Sarah Lin", "role": "Alignment Research Director", "focus": "Governance & Safety Protocols" },
+    { "name": "Alex Rivera", "role": "Infrastructure Lead", "focus": "Git Worktrees & Sandboxing" }
+  ]
+}
