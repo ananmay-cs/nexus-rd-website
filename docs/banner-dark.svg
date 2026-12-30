@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="gradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#05070c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#090d16;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f1f5f9;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#gradDark)"/>
+  <circle cx="240" cy="180" r="140" fill="#06b6d4" opacity="0.12" filter="url(#glow)"/>
+  <circle cx="960" cy="120" r="160" fill="#3b82f6" opacity="0.10" filter="url(#glow)"/>
+  <circle cx="600" cy="260" r="100" fill="#06b6d4" opacity="0.08" filter="url(#glow)"/>
+  <path d="M 100 140 Q 300 60 500 140 T 900 140" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.35"/>
+  <path d="M 150 160 Q 350 100 550 160 T 950 160" fill="none" stroke="#3b82f6" stroke-width="1.5" opacity="0.25"/>
+  <text x="600" y="160" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="-2">Nexus R&D</text>
+  <text x="600" y="210" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500" fill="#94a3b8" text-anchor="middle" letter-spacing="4">Advanced Research &amp; Development Office</text>
+  <rect x="440" y="235" width="160" height="6" rx="3" fill="#06b6d4"/>
+</svg>
