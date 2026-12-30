@@ -9,8 +9,8 @@
   <a href="https://github.com/ananmay-cs/nexus-rd-website/stargazers"><img src="https://img.shields.io/github/stars/ananmay-cs/nexus-rd-website?style=for-the-badge&color=cyan&label=Stars" alt="GitHub stars"/></a>
   <a href="https://github.com/ananmay-cs/nexus-rd-website/network/members"><img src="https://img.shields.io/github/forks/ananmay-cs/nexus-rd-website?style=for-the-badge&color=blue&label=Forks" alt="GitHub forks"/></a>
   <a href="https://github.com/ananmay-cs/nexus-rd-website/issues"><img src="https://img.shields.io/github/issues/ananmay-cs/nexus-rd-website?style=for-the-badge&color=red&label=Issues" alt="GitHub issues"/></a>
-  <a href="https://github.com/ananmay-cs/nexus-rd-website/pulls"><img src="https://img.shields.io/github/issues-pr/ananmay-cs/nexus-rd-website?style=for-the-badge&color=green&label=Pull Requests" alt="GitHub pull requests"/></a>
-  <a href="https://github.com/ananmay-cs/nexus-rd-website/commits/main"><img src="https://img.shields.io/github/last-commit/ananmay-cs/nexus-rd-website/main?style=for-the-badge&color=purple&label=Last Commit" alt="Last commit"/></a>
+  <a href="https://github.com/ananmay-cs/nexus-rd-website/pulls"><img src="https://img.shields.io/github/issues-pr/ananmay-cs/nexus-rd-website?style=for-the-badge&color=green&label=Pull%20Requests" alt="GitHub pull requests"/></a>
+  <a href="https://github.com/ananmay-cs/nexus-rd-website/commits/main"><img src="https://img.shields.io/github/last-commit/ananmay-cs/nexus-rd-website/main?style=for-the-badge&color=purple&label=Last%20Commit" alt="Last commit"/></a>
   <a href="https://github.com/ananmay-cs/nexus-rd-website/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ananmay-cs/nexus-rd-website?style=for-the-badge&color=orange&label=License" alt="License"/></a>
   <br/><br/>
   <a href="https://github.com/ananmay-cs/nexus-rd-website"><img src="https://img.shields.io/badge/View_on-GitHub-cyan?style=for-the-badge&logo=github" alt="View on GitHub"/></a>
